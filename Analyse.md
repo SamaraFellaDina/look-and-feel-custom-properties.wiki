@@ -20,7 +20,7 @@ body {
   --Secundairy-color: #01f3e6;
 }
 ```
-Wanneer je deze wilt gebruiken, maak je gebruik van het `var()` element om duidelijk te maken dat er gerefereerd moet worden naar de gegeven kleuren die bij de `body` zijn genoemd. Je wil bijvoorbeeld een `button` de `--Primairy-color` geven. Dat gaat als volgt:
+Wanneer je bijvoorbeeld de `--Primairy-color` wilt gebruiken, maak je gebruik van het `var()` element om duidelijk te maken dat er gerefereerd moet worden naar de gegeven kleuren die bij de `body` zijn genoemd. Je wil bijvoorbeeld een `button` de `--Primairy-color` geven. Dat gaat als volgt:
 
 ```css
 button {
