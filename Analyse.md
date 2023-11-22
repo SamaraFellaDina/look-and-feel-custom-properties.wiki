@@ -26,7 +26,7 @@ body {
   --font-size: var(--base-font-size) * var(--modifier);
 ```
 
-* Het hoeft verder niet in een globale parent, het kan ook specifieker. Wanneer je bijvoorbeeld in een button een bepaalde stijl wilt toepassen is dat ook mogelijk om hiervoor ook een stijl te maken. 
+* Het hoeft verder niet in een globale parent, het kan ook specifieker. Wanneer je bijvoorbeeld in een `button` een bepaalde stijl wilt toepassen is dat ook mogelijk om hiervoor ook een stijl te maken. 
 
 ```css
 button {
