@@ -18,6 +18,7 @@ Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige
 body {
   --Primairy-color: #a24e34;
   --Secundairy-color: #01f3e6;
+}
 ```
 Wanneer je deze wilt gebruiken, maak je gebruik van het `var()` element om duidelijk te maken dat er gerefereerd moet worden naar de gegeven kleuren die bij de `body` zijn genoemd. Je wil bijvoorbeeld een `button` de `--Primairy-color` geven. Dat gaat als volgt:
 
