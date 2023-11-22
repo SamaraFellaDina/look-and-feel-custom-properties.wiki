@@ -19,7 +19,21 @@ Deze manier van uitwerking zorgt ervoor dat je de huisstijl (of living styleguid
 # Hoe werkt het?
 Door bij een `parent` te gaan invullen welke onderdelen en elementen nodig zijn welke kleuren en fonts nodig zijn om de huisstijl gemakkelijker toepasbaar te maken. Denk bijvoorbeeld aan een `body` of een `HTML`
 
+```css
+body {
+  --base-font-size: 16px;
+  --modifier: 2;
+  --font-size: var(--base-font-size) * var(--modifier);
+```
+
 * Het hoeft verder niet in een globale parent, het kan ook specifieker. Wanneer je bijvoorbeeld in een button een bepaalde stijl wilt toepassen is dat ook mogelijk om hiervoor ook een stijl te maken. 
+
+```css
+button {
+  --color: blue;
+  --font-size: 18 px;
+  --border-radius: 2px;
+```
 
 ## Wat is belangrijk tijdens dit proces?
 * Naamgeving! Zorg dat je eenheden een duidelijke naamgeving hebben. Wees specifiek en geef een logische en duidelijke naamgeving een een propertie. 
