@@ -6,13 +6,21 @@ Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige
 
 * Dit is een manier van coderen die ervoor zorgt dat je dingen als kleur, fonts en andere specificaties niet hoeft te herhalen in je code. Dit heet ookwel DRY (Don't Repeat Yourself)
 
-* Het is onder andere handig om je huisstijl kleuren te kunnen plaatsen 
+* Het is onder andere handig om je huisstijl kleuren te kunnen plaatsen. Er zijn veel grote bedrijven die een veel code bevatten en natuurlijk een huisstijl. Het is daarom handig dat deze code gemakkelijk al is gecreeerd. 
 
 ### Hoe pas je custom properties toe?
 * Custom properties moeten in een `selector` staan. Dit zou je bijvoorbeeld in een body kunnen plaatsen, maar het kan ook lokaler zoals bij een button. 
 
 ### Kort samengevat
 Deze manier van uitwerking zorgt ervoor dat je de huisstijl (of living styleguide) elementen makkelijk kan implenmenteren in je eigen code en jezelf niet hoeft te herhalen. 
+
+
+
+# Hoe werkt het?
+Door bij een `parent` te gaan invullen welke onderdelen en elementen nodig zijn welke kleuren en fonts nodig zijn om de huisstijl gemakkelijker toepasbaar te maken. Denk bijvoorbeeld aan een `body` of een `HTML`
+
+* Het hoeft verder niet in een globale parent, het kan ook specifieker. Wanneer je bijvoorbeeld in een button een bepaalde stijl wilt toepassen is dat ook mogelijk om hiervoor ook een stijl te maken. 
+
 
 # Welke onderdelen van de living styleguide kunnen worden overgenomen?
 
