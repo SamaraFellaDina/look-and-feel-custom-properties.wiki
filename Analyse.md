@@ -20,5 +20,5 @@ Deze manier van uitwerking zorgt ervoor dat je de huisstijl (of living styleguid
 
 
 # Bronnen
-* [mdn web docs | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
-* [css-tricks | Complete guide to custom properties](https://css-tricks.com/a-complete-guide-to-custom-properties/#h-why-care-about-css-custom-properties)
+* [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+* [**css-tricks | Complete guide to custom properties**](https://css-tricks.com/a-complete-guide-to-custom-properties/#h-why-care-about-css-custom-properties)
