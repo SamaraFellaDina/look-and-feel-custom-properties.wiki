@@ -11,6 +11,24 @@ Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige
 ### Hoe pas je custom properties toe?
 * Custom properties moeten in een `selector` staan. Dit zou je bijvoorbeeld in een body kunnen plaatsen, maar het kan ook lokaler zoals bij een button. 
 
+## Wat is een var() element? 
+`var()` is een element die definieert naar de custom properties. Je gaat dus als allereerst custom properties geven aan een body. Hieronder zie je een voorbeeld waarbij er in de `body` kleuren zijn gegeven die defineren naar de primaire en secundaire kleuren.
+
+```css
+body {
+  --Primairy-color: #a24e34;
+  --Secundairy-color: #01f3e6;
+```
+Wanneer je deze wilt gebruiken, maak je gebruik van het `var()` element om duidelijk te maken dat er gerefereerd moet worden naar de gegeven kleuren die bij de `body` zijn genoemd. Je wil bijvoorbeeld een `button` de `--Primairy-color` geven. Dat gaat als volgt:
+
+```css
+button {
+  color: var(--Primairy-color);
+  border-radius: 2px;
+}
+```
+Zoals je kan zien zorgt het `var()` element ervoor dat er terug wordt gerefereerd naar de gegeven kleur die behoort bij de `--Primairy-color`.
+
 ### Kort samengevat
 Deze manier van uitwerking zorgt ervoor dat je de huisstijl (of living styleguide) elementen makkelijk kan implenmenteren in je eigen code en jezelf niet hoeft te herhalen. 
 
@@ -23,7 +41,7 @@ Door bij een `parent` te gaan invullen welke onderdelen en elementen nodig zijn 
 body {
   --base-font-size: 16px;
   --modifier: 2;
-  --font-size: var(--base-font-size) * var(--modifier);
+  --font-size: var(--base-font-size) * var(--modifier);  
 ```
 
 * Het hoeft verder niet in een globale parent, het kan ook specifieker. Wanneer je bijvoorbeeld in een `button` een bepaalde stijl wilt toepassen is dat ook mogelijk om hiervoor ook een stijl te maken. 
