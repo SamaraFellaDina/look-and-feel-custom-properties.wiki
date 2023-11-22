@@ -15,3 +15,10 @@ Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige
 Deze manier van uitwerking zorgt ervoor dat je de huisstijl (of living styleguide) elementen makkelijk kan implenmenteren in je eigen code en jezelf niet hoeft te herhalen. 
 
 # Welke onderdelen van de living styleguide kunnen worden overgenomen?
+
+
+
+
+# Bronnen
+* [mdn web docs | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
+* [css-tricks | Complete guide to custom properties](https://css-tricks.com/a-complete-guide-to-custom-properties/#h-why-care-about-css-custom-properties)
