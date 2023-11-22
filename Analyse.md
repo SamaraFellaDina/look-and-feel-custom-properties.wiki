@@ -56,14 +56,14 @@ button {
 
 ## Wat is belangrijk tijdens dit proces?
 * Naamgeving! Zorg dat je eenheden een duidelijke naamgeving hebben. Wees specifiek en geef een logische en duidelijke naamgeving een een propertie. 
-  * heb dus speciefieke naamgeving. Hieronder zie je een goed voorbeeld van een juiste naamgeving.  
+* heb dus speciefieke naamgeving. Hieronder zie je een goed voorbeeld van een juiste naamgeving.  
 ```css
 body {
   --Primairy-color: white; 
   --Secundaire-color: black;
 ```
 
-  * En hier zie je een voorbeeld van een onduidelijke naamgeving.
+* En hier zie je een voorbeeld van een onduidelijke naamgeving.
 ```css
 body {
   --white-color: white; 
