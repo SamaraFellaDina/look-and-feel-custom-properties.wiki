@@ -8,7 +8,10 @@ Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige
 
 * Het is onder andere handig om je huisstijl kleuren te kunnen plaatsen 
 
+### Hoe pas je custom properties toe?
+* Custom properties moeten in een `selector` staan. Dit zou je bijvoorbeeld in een body kunnen plaatsen, maar het kan ook lokaler zoals bij een button. 
+
 ### Kort samengevat
 Deze manier van uitwerking zorgt ervoor dat je de huisstijl (of living styleguide) elementen makkelijk kan implenmenteren in je eigen code en jezelf niet hoeft te herhalen. 
 
-#
+# Welke onderdelen van de living styleguide kunnen worden overgenomen?
