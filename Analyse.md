@@ -21,6 +21,23 @@ Door bij een `parent` te gaan invullen welke onderdelen en elementen nodig zijn 
 
 * Het hoeft verder niet in een globale parent, het kan ook specifieker. Wanneer je bijvoorbeeld in een button een bepaalde stijl wilt toepassen is dat ook mogelijk om hiervoor ook een stijl te maken. 
 
+## Wat is belangrijk tijdens dit proces?
+* Naamgeving! Zorg dat je eenheden een duidelijke naamgeving hebben. Wees specifiek en geef een logische en duidelijke naamgeving een een propertie. 
+
+***
+heb dus speciefieke naamgeving. Hieronder zie je een goed voorbeeld van een juiste naamgeving.  
+```css
+body {
+  --Primairy-color: white; 
+  --Secundaire-color: black;
+```
+
+En hier zie je een voorbeeld van een onduidelijke naamgeving.
+```css
+body {
+  --white-color: white; 
+  --black-color: black;
+```
 
 # Welke onderdelen van de living styleguide kunnen worden overgenomen?
 
