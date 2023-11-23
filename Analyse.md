@@ -82,9 +82,7 @@ er worden naar de volgende onderdelen gekeken:
 * Kleuren
 * Typografie
 * Buttons
-* Buttons
-* Iconen
-* Logo's
+
 
 ## Kleuren
 ### Wat valt je op?
