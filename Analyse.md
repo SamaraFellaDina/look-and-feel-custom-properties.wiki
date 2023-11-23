@@ -147,7 +147,7 @@ Wanneer je dan leuke extensions hebt, kan je ook gemakkelijk zien of het program
 Funda gebruikt als allereerst een font van Proxima Nova, maar dat is een `@font-face`.
 
 ### Wat valt je op?
-* De headings en alle paragraven gebruiken eigenlijk standaard de kleur `#333333;`. Deze heb ik net behandeld toevallig. Het gaat namelijk over de primaire kleur. Dit geldt voor het h1, h2, h3 en het p element. Hiervoor kan dus shorthand gebruikt worden. Wanneer ik de custom propertie wil implenmenteren, zie ik meteen een duidelijk overzicht van de kleuren.
+* De headings en alle paragraven gebruiken eigenlijk standaard de kleur `#333333;`. Deze heb ik net behandeld toevallig. Het gaat namelijk over de primaire kleur. Dit geldt voor het `h1`, `h2`, `h3` en het `p` element. Hiervoor kan dus shorthand gebruikt worden. Wanneer ik de custom property wil implenmenteren, zie ik meteen een duidelijk overzicht van de kleuren.
 
 ![opties custom properties](https://i.imgur.com/rXvgNQd.png)
 
