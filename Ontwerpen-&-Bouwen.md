@@ -240,4 +240,36 @@ Zelf vindt ik dat ik de code een goede naamgeving heb gegeven en dat ik het op e
 
 ### Wat is de DRY methode?
 DRY (ookwel Don't Repeat Yourself). Wij hebben hier les in gehad, maar ik ga hier nog een keer een korte samenvatting plaatsen wat deze methode nou eigenlijk inhoud. En of ik deze methode goed heb toegepast in mijn eigen werk. 
+* Maak gebruik van stylehand grouping. Dat geld als je voor meerdere elementen dezelfde properties gebruikt. 
+
+```css
+h1{
+color: #008000;
+font-family arial helvetica sans-serif;
+}
+h2{
+color: #008000;
+font-family arial helvetica sans-serif;
+}
+h3{
+color: #008000;
+font-family arial helvetica sans-serif;
+}
+h4{
+color: #008000;
+font-family arial helvetica sans-serif;
+}
+```
+> Iewl dit wil je *niet*.
+
+```css
+h1, h2, h3, h4{
+color: #008000;
+font-family arial helvetica sans-serif;
+}
+```
+> phew, veel beter en compacter.
+
+# Bronnen
+*[Medium.com](https://medium.com/circuits-technical-talks/dry-css-9cbe3215af3d)
 
