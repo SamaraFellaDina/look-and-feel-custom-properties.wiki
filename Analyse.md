@@ -117,6 +117,27 @@ Hieronder zie je ook de huidige code die voor deze uiting wordt gebruikt
 
 #### Code
 Wat zou dan een goede code zijn om van deze waardes custom properties te maken? 
+* Allereerst heb ik op de naamgeving gelet. Aangezien elke sectie verschillende kleuren hebben kan je het een gemakkelijke naam geven. Dingen als `--primairy-color-orange`. Het ziet er als volgt uit:
+
+```css
+html {
+    --primairy-color-orange: #F7A100
+    --primairy-color-white: #FFFFFF
+    --primairy-color-blue: #0071B3
+    --primairy-color-black: #333333
+
+    --secundairy-color-brown:#53241B
+    --secundairy-color-blue:##478BB3
+    --secundairy-color-yellow:##F8C463
+    --secundairy-color-brown:#66BA96
+
+    --grayscale-color-lightest-gray:#EDEDED
+    --grayscale-color-light-gray:#CCCCCC
+    --grayscale-color-gray:#666666
+    --grayscale-color-darkest-gray:#333333
+
+}
+```
 
 # Bronnen
 * [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
