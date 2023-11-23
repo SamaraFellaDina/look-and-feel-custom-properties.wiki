@@ -31,8 +31,28 @@ Dit wil ik graag in mijn schets bouwen, om daarna goed te kijken door welke onde
 # Bouwen
 Uiteindelijk ben ik een website gaan bouwen en gaan testen op een eigen pagina. [De site over custom-properties kan je hier vinden](https://samarafelladina.github.io/look-and-feel-custom-properties/).
 
-# Welke codes had ik eerder al geanalyseerd?
+## Welke codes had ik eerder al geanalyseerd?
 Ik had al bedacht hoe sommige code eruit zou zien. Ik had gekeken naar kleur en heb gekeken naar andere elementen die eventueel een custom propertie kunnen zijn. 
+
+```css
+html {
+    --primairy-color-orange: #F7A100;
+    --primairy-color-white: #FFFFFF;
+    --primairy-color-blue: #0071B3;
+    --primairy-color-black: #333333;
+
+    --secundairy-color-brown:#53241B;
+    --secundairy-color-blue:#478BB3;
+    --secundairy-color-yellow:#F8C463;
+    --secundairy-color-brown:#66BA96;
+
+    --grayscale-color-lightest-gray:#EDEDED;
+    --grayscale-color-light-gray:#CCCCCC;
+    --grayscale-color-gray:#666666;
+    --grayscale-color-darkest-gray:#333333;
+
+}
+```
 
 
 
