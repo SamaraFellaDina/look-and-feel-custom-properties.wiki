@@ -134,6 +134,7 @@ Logisch eigenlijk, je wilt dat het font + de fallback op een juiste manier wordt
 html {
     --fonts:"ProximaNova", sans-serif;    
 }
+```
 * font-size
 Ook dacht ik dat het handig was om de grootte van de `<p>` waarde een custom property te geven, aangezien deze niet meteen werd opgenomen door het `<button>` element. Daarom leek het me handig om een element te maken voor "regular-text". Zo kan je ook gemakkelijk de grootte aanpassen van de algemene leesteskt van een website.
 ```css
