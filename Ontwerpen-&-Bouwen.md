@@ -128,7 +128,7 @@ html {
 }
 ```
 * fonts
-Logisch eigenlijk, je wilt dat het font + de fallback op een juiste manier wordt meimplenmenteerd. Daarom dacht ik tijdens het maken van de tekst van, waarom is dit eigenlijk geen custom property. Ik merkte namelijk tijdens het bouwen dat de `<button>` niet het juiste font kreeg, ondanks dat de `font-family` in de body zat. Daarom dacht ik dat het toch handig was om voor de `font-family` een custom property te maken voor dit soort gevallen. 
+  *Logisch eigenlijk, je wilt dat het font + de fallback op een juiste manier wordt meimplenmenteerd. Daarom dacht ik tijdens het maken van de tekst van, waarom is dit eigenlijk geen custom property. Ik merkte namelijk tijdens het bouwen dat de `<button>` niet het juiste font kreeg, ondanks dat de `font-family` in de body zat. Daarom dacht ik dat het toch handig was om voor de `font-family` een custom property te maken voor dit soort gevallen. 
 
 ```css
 html {
@@ -136,7 +136,7 @@ html {
 }
 ```
 * font-size
-Ook dacht ik dat het handig was om de grootte van de `<p>` waarde een custom property te geven, aangezien deze niet meteen werd opgenomen door het `<button>` element. Daarom leek het me handig om een element te maken voor "regular-text". Zo kan je ook gemakkelijk de grootte aanpassen van de algemene leesteskt van een website.
+  *Ook dacht ik dat het handig was om de grootte van de `<p>` waarde een custom property te geven, aangezien deze niet meteen werd opgenomen door het `<button>` element. Daarom leek het me handig om een element te maken voor "regular-text". Zo kan je ook gemakkelijk de grootte aanpassen van de algemene leesteskt van een website.
 ```css
 html {
    --regular-text: 16px;
