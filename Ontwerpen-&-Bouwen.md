@@ -7,5 +7,13 @@ Ik wil kijken hoe ik het precies wil gaan vormgeven. Ik wil het best simpel make
 * Ik wil kijken hoe ik knoppen kan vormgeven. 
 * En ik wil kijken hoe ik dingen als `<p>` & `<button>` wil gaan positioneren. 
 
+Ik heb al aardig gekeken hoe de custom properties er per onderdeel er gaan uitzien, maar door het uiteindelijk te gaan bouwen kan ik meer dingen inzien. 
+
+** Breakdowmschets
+* Ik wil een pagina met:
+  * verschillende headings
+  * Platte tekst (het `<p>` element`
+  
+
 # Bouwen
 Uiteindelijk ben ik een website gaan bouwen en gaan testen op een eigen pagina. [De site over custom-properties kan je hier vinden](https://samarafelladina.github.io/look-and-feel-custom-properties/).
