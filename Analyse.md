@@ -163,6 +163,13 @@ h1, h2, h3, h4, h5, h6, p {
 ```
 * Ik heb het gebruikte font van Funda ook ingevoegd in de body, aangezien die ook wordt gebruikt in het hele bestand. 
 
+```css
+@font-face {
+    font-family: "proxima-nova";
+    src: url("...\assets\fonts\ProximaNova-Regular.otf")format("opentype");
+}
+```
+
 
 
 # Bronnen
