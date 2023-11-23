@@ -93,8 +93,30 @@ Voor de kleuren kunnen we in de `html` parent de kleuren plaatsen, aangezien dez
 
 ![Foto van de kleuren](https://i.imgur.com/HWGNfRr.png)
 
-#### Code
+Hieronder zie je ook de huidige code die voor deze uiting wordt gebruikt
 
+```css
+<h3 class="colors-h3">Primaire kleuren</h3> 
+      <div class="color-sample" style="background-color: #f7A100">
+      <div class="color-sample" style="background-color: #FFFFFF;">
+      <div class="color-sample" style="background-color: #0071B3;">
+      <div class="color-sample" style="background-color: #333333;">
+
+      <h3 class="colors-h3">Secundaire kleuren</h3>
+      <div class="color-sample" style="background-color: #53241b">
+      <div class="color-sample" style="background-color: #478bb3">
+      <div class="color-sample" style="background-color: #f8c463">
+      <div class="color-sample" style="background-color: #66ba96">
+
+      <h3 class="colors-h3">Grijstinten</h3>
+      <div class="color-sample" style="background-color: #EDEDED;">
+      <div class="color-sample" style="background-color: #CCCCCC;">
+      <div class="color-sample" style="background-color: #666666;">
+      <div class="color-sample" style="background-color: #333333;">
+```
+
+#### Code
+Wat zou dan een goede code zijn om van deze waardes custom properties te maken? 
 
 # Bronnen
 * [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
