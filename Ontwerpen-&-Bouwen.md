@@ -117,5 +117,17 @@ Bij de html heb ik simpelweg alle code geimplenmenteerd. Ik heb het een beetje g
 </html>
 ```
 
+## CSS
+Ik had bij de analysefase al een aantal custom properties kunnen maken, echter tijdens het maken van deze code merkte ik dat er meer eenheden bestaan waarbij dit van toepassing is. Wat kwam ik nog meer tegen?
+* `border-radius`
+  * Het viel me als allereerst op dat alle knoppen van Funda bijna geen `border-radius` hebben, alleen geldt dat niet alleen voor knoppen. Dit kan nameljik ook gelden voor foto's, forms, en divs. Dus je kon deze eenheid eerder beschouwen als een `--content-radius`, zelf vind ik dit een goede naamgeving aangezien het voor algemene content is. Daarom heb ik deze content property in de `html` parent geplaatst. Ik vernoemde eerder al dat deze content een strakke `border-radius` heeft, echter heeft het geen waarde van 0. Ik heb deze waarde op `3px` gezet, omdat het zo nog steeds strak lijkt maar een kleine radius heeft.
 
+```css
+html {
+  --content-radius:3px;
+}
+
+### De code
+
+## Vindt je dat je de code goed hebt onderbouwd?
 
