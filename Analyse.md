@@ -196,7 +196,7 @@ html {
 
 Zo kan je de radius gemakkelijk gebruiken op anderen elementen, ook kan je bij twijfel de eenheid aanpassen bij de custom properties.
 
-```
+```css
 button {
     border-radius: var(--content-radius);
 }
