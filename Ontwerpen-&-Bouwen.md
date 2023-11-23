@@ -53,6 +53,8 @@ html {
 
 }
 ```
+## HTML
+Bij de html heb ik simpelweg alle code geimplenmenteerd. Ik heb het een beetje gemaakt zoals ik het in GitHub zou maken namelijk: headings gebruiken om vragen te beantwoorden. Daarom gebruik ik een variatie van `<h1>`,`<h2>`,`<h3>`
 
 
 
