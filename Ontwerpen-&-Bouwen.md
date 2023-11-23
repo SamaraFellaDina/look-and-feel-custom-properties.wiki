@@ -240,7 +240,7 @@ Zelf vindt ik dat ik de code een goede naamgeving heb gegeven en dat ik het op e
 
 ### Wat is de DRY methode?
 DRY (ookwel Don't Repeat Yourself). Wij hebben hier les in gehad, maar ik ga hier nog een keer een korte samenvatting plaatsen wat deze methode nou eigenlijk inhoud. En of ik deze methode goed heb toegepast in mijn eigen werk. 
-* Maak gebruik van stylehand grouping. Dat geld als je voor meerdere elementen dezelfde properties gebruikt. 
+* Maak gebruik van selector grouping. Dat geld als je voor meerdere elementen dezelfde properties gebruikt. 
 
 ```css
 h1{
@@ -269,6 +269,24 @@ font-family arial helvetica sans-serif;
 }
 ```
 > phew, veel beter en compacter.
+
+* Verder maak je dan ook gebruik van shorthand. Hierbij zorg je dat dingen als een `padding` en een `margin` in een keer worden behandeld in een zin in plaats dat je steeds een nieuwe regel maakt. 
+```css
+div{
+margin-top: 0px;
+margin-right: 10px;
+margin-bottom: 0px;
+margin-left: 10px;
+} 
+```
+>iewl dit wil je niet. 4 regels voor eigenlijk één property
+```css
+div{
+margin:0px 10px 0px 10px;
+}
+```
+>phew, dat scheelt al veel regels en moeite
+
 
 #### Wat valt je op aan deze methode
 * Ik heb deze methode al aardig onder de knie, alleen heb ik de termen selector grouping en shorthand door elkaar gehaald. Ik had namelijk nog misschien kunnen kijken of ik gebruik kon maken van shorthand in mijn code.
