@@ -121,20 +121,20 @@ Wat zou dan een goede code zijn om van deze waardes custom properties te maken?
 
 ```css
 html {
-    --primairy-color-orange: #F7A100
-    --primairy-color-white: #FFFFFF
-    --primairy-color-blue: #0071B3
-    --primairy-color-black: #333333
+    --primairy-color-orange: #F7A100;
+    --primairy-color-white: #FFFFFF;
+    --primairy-color-blue: #0071B3;
+    --primairy-color-black: #333333;
 
-    --secundairy-color-brown:#53241B
-    --secundairy-color-blue:##478BB3
-    --secundairy-color-yellow:##F8C463
-    --secundairy-color-brown:#66BA96
+    --secundairy-color-brown:#53241B;
+    --secundairy-color-blue:##478BB3;
+    --secundairy-color-yellow:##F8C463;
+    --secundairy-color-brown:#66BA96;
 
-    --grayscale-color-lightest-gray:#EDEDED
-    --grayscale-color-light-gray:#CCCCCC
-    --grayscale-color-gray:#666666
-    --grayscale-color-darkest-gray:#333333
+    --grayscale-color-lightest-gray:#EDEDED;
+    --grayscale-color-light-gray:#CCCCCC;
+    --grayscale-color-gray:#666666;
+    --grayscale-color-darkest-gray:#333333;
 
 }
 ```
