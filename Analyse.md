@@ -75,7 +75,7 @@ body {
   --white-color: white; 
   --black-color: black;
 ```
-Je wilt de naamgeving van het element dus ook een naam geven die te maken heeft met de funtie die hij heeft in de huisstijl en voor de website. 
+Je wilt de naamgeving van het element dus ook een naam geven die te maken heeft met de functie die hij heeft in de huisstijl en voor de website. 
 
 # Welke onderdelen van de living styleguide kunnen worden overgenomen?
 er worden naar de volgende onderdelen gekeken: 
