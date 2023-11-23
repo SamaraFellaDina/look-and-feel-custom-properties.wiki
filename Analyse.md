@@ -1,6 +1,12 @@
 # Wat is de opdracht? 
 
-Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige opdracht hebben we al gekeken naar de [The living styleguide](), deze wordt verder bekeken tijdens deze opdracht.
+Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige opdracht hebben we al gekeken naar de [The living styleguide](), deze wordt verder bekeken tijdens deze opdracht. Ik ga de elementen analyseren en bekijken hoe ik deze onderdelen maak tot custom properties
+* Denk aan elementen als:
+  * Font sizes
+  * Kleuren
+  * Borders
+  * Breedtes en/of hoogtes van elementen.
+* Er wordt gekeken welke waardes nu vaak voorkomen in de code om hiervoor een custom propertie te creeeren. 
 
 ## Wat zijn custom properties?
 
