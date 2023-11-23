@@ -21,6 +21,12 @@ Dit wil ik graag in mijn schets bouwen, om daarna goed te kijken door welke onde
 
 ![breakdownschets](https://i.imgur.com/9rTiUSZ.jpg)
 
+#### Welke onderdelen kom je tegen in deze schets? 
+* `<h1>` & `<h2>`
+* `<p>`
+* `<button>`
+* `<div>
+
 
 # Bouwen
 Uiteindelijk ben ik een website gaan bouwen en gaan testen op een eigen pagina. [De site over custom-properties kan je hier vinden](https://samarafelladina.github.io/look-and-feel-custom-properties/).
