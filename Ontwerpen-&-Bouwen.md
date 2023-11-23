@@ -333,5 +333,5 @@ h1, h2, h3, h4, h5, h6, p {
   * Er worden geen spaties gebruikt, maar streepjes.
 
 # Bronnen
-*[Medium.com](https://medium.com/circuits-technical-talks/dry-css-9cbe3215af3d)
+* [Medium.com](https://medium.com/circuits-technical-talks/dry-css-9cbe3215af3d)
 
