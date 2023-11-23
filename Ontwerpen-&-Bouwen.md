@@ -12,7 +12,9 @@ Ik heb al aardig gekeken hoe de custom properties er per onderdeel er gaan uitzi
 ## Breakdowmschets
 * Ik wil een pagina met:
   * verschillende headings
-  * Platte tekst (het `<p>` element`
+  * Platte tekst (het `<p>` element)
+  * Een tekst met een kader
+  * Het weergeven van de custom properties
   
 
 # Bouwen
