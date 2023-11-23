@@ -9,7 +9,7 @@ Ik wil kijken hoe ik het precies wil gaan vormgeven. Ik wil het best simpel make
 
 Ik heb al aardig gekeken hoe de custom properties er per onderdeel er gaan uitzien, maar door het uiteindelijk te gaan bouwen kan ik meer dingen inzien. 
 
-** Breakdowmschets
+## Breakdowmschets
 * Ik wil een pagina met:
   * verschillende headings
   * Platte tekst (het `<p>` element`
