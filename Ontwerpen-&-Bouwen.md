@@ -25,7 +25,7 @@ Dit wil ik graag in mijn schets bouwen, om daarna goed te kijken door welke onde
 * `<h1>` & `<h2>`
 * `<p>`
 * `<button>`
-* `<div>
+* `<div>`
 
 
 # Bouwen
