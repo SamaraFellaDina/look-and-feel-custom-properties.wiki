@@ -239,5 +239,5 @@ div {
 Zelf vindt ik dat ik de code een goede naamgeving heb gegeven en dat ik het op een duidelijke manier heb georganiseerd. Ook heb ik gebruik gemaakt van shorthand code, om zo gemakkelijk een duidelijke structuur te houden. Echter heb ik me nog niet erg verdiept in een andere methode. 
 
 ### Wat is de DRY methode?
-DRY (ookwel Don't Repeat Yourself)
+DRY (ookwel Don't Repeat Yourself). Wij hebben hier les in gehad, maar ik ga hier nog een keer een korte samenvatting plaatsen wat deze methode nou eigenlijk inhoud. En of ik deze methode goed heb toegepast in mijn eigen werk. 
 
