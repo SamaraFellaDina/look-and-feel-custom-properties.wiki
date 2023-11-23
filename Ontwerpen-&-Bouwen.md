@@ -53,9 +53,69 @@ html {
 
 }
 ```
-## HTML
-Bij de html heb ik simpelweg alle code geimplenmenteerd. Ik heb het een beetje gemaakt zoals ik het in GitHub zou maken namelijk: headings gebruiken om vragen te beantwoorden. Daarom gebruik ik een variatie van `<h1>`,`<h2>`,`<h3>`
 
+
+
+
+
+## HTML
+Bij de html heb ik simpelweg alle code geimplenmenteerd. Ik heb het een beetje gemaakt zoals ik het in GitHub zou maken namelijk: headings gebruiken om vragen te beantwoorden. Daarom gebruik ik een variatie van `<h1>`,`<h2>`,`<h3>`. Ik heb uiteindelijk alles gemakkelijk onder elkaar weten te zetten, soms heb ik een `id` moeten gebruiken om specifieker te zijn. 
+
+### de code
+```html
+<!DOCTYPE html>
+<html lang="NL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom properties</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    
+    <h1>Hi! Welkom bij mijn custom properties!</h1>
+    <h2>Wat is het doel van deze opdracht?</h2>
+    <p> Met deze opdracht kijk ik welke custom properties er wellicht allemaal zijn om ze zo allemaal in te voegen voor mijn eigen huisstijl.</p>
+    <button>Wow! ik ben een knop</button>
+    <button id="alternative-button">Wauwie! nog een knop!</button>
+    <h3>Waarvoor kan je custom properties gebruiken?</h3>
+    <li>Voor fonts</li>
+    <li>Voor kleuren</li>
+    <li>Voor borders</li>
+    <li>Voor breedtes en/of hoogtes</li>
+    
+    <div>
+        <h3>Welke custom properties heb je verwerkt op deze site?</h3>
+        <p>Ik heb tijdens dit onderzoek gekeken naar wat allemaal belangrijk is om te implenmenteren. Daarnaast was het ook een kwestie van basis elementen te maken en custom properties daarop in te voegen. Hieronder kan je zien welke code ik heb gebruikt voor de custom properties. Deze heb ik in de html parent gedaan.</p>
+    
+        <div id="custom-properties">
+            <p>
+                html {<br>
+                --primairy-color-orange: #F7A100;<br>
+                --primairy-color-white: #FFFFFF;<br>
+                --primairy-color-blue: #0071B3;<br>
+                --primairy-color-black: #333333;<br>
+            
+                --secundairy-color-brown:#53241B;<br>
+                --secundairy-color-blue:#478BB3;<br>
+                --secundairy-color-yellow:#F8C463;<br>
+                --secundairy-color-brown:#66BA96;<br>
+            
+                --grayscale-color-lightest-gray:#EDEDED;<br>
+                --grayscale-color-light-gray:#CCCCCC;<br>
+                --grayscale-color-gray:#666666;<br>
+                --grayscale-color-darkest-gray:#333333;<br>
+            
+                --content-radius: 3px;<br>
+                --regular-text: 16px;<br>
+                --fonts:"ProximaNova", sans-serif<br> 
+            }
+            </p>
+    </div>
+</body>
+</html>
+```
 
 
 
