@@ -19,7 +19,7 @@ Dit wil ik graag in mijn schets bouwen, om daarna goed te kijken door welke onde
 
 ### De schets
 
-![breakdownschets](blob:https://imgur.com/3b938047-d163-4095-8d01-129a7c433646)
+![breakdownschets](https://i.imgur.com/9rTiUSZ.jpg)
 
 
 # Bouwen
