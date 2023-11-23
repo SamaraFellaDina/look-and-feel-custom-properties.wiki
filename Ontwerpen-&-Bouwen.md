@@ -236,4 +236,8 @@ div {
 ```
 
 ## Vindt je dat je de code goed hebt onderbouwd?
+Zelf vindt ik dat ik de code een goede naamgeving heb gegeven en dat ik het op een duidelijke manier heb georganiseerd. Ook heb ik gebruik gemaakt van shorthand code, om zo gemakkelijk een duidelijke structuur te houden. Echter heb ik me nog niet erg verdiept in een andere methode. 
+
+### Wat is de DRY methode?
+DRY (ookwel Don't Repeat Yourself)
 
