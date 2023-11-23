@@ -31,6 +31,9 @@ Dit wil ik graag in mijn schets bouwen, om daarna goed te kijken door welke onde
 # Bouwen
 Uiteindelijk ben ik een website gaan bouwen en gaan testen op een eigen pagina. [De site over custom-properties kan je hier vinden](https://samarafelladina.github.io/look-and-feel-custom-properties/).
 
+# Welke codes had ik eerder al geanalyseerd?
+Ik had al bedacht hoe sommige code eruit zou zien. Ik had gekeken naar kleur en heb gekeken naar andere elementen die eventueel een custom propertie kunnen zijn. 
+
 
 
 
