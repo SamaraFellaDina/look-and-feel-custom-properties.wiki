@@ -270,6 +270,34 @@ font-family arial helvetica sans-serif;
 ```
 > phew, veel beter en compacter.
 
+#### Wat valt je op aan deze methode
+* Ik heb deze methode al aardig onder de knie, alleen heb ik de termen selector grouping en shorthand door elkaar gehaald. Ik had namelijk nog misschien kunnen kijken of ik gebruik kon maken van shorthand in mijn code.
+
+```css
+body {
+    font-family: var(--fonts);
+    margin: auto;
+    margin-top: 5em;
+    margin-left: 5em;
+    margin-right: 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+```
+
+Dit is namelijk nu hoe ik de body had geschreven, ik had hier eigenlijk gebruik van shorthand kunnen maken. Ik heb dit uiteindelijk toch veranderd en versimpeld
+
+```css
+body {
+    font-family: var(--fonts);
+    margin: 5em 5em 5em 5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+```
+
 # Bronnen
 *[Medium.com](https://medium.com/circuits-technical-talks/dry-css-9cbe3215af3d)
 
