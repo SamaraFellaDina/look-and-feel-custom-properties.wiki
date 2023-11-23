@@ -127,8 +127,8 @@ html {
     --primairy-color-black: #333333;
 
     --secundairy-color-brown:#53241B;
-    --secundairy-color-blue:##478BB3;
-    --secundairy-color-yellow:##F8C463;
+    --secundairy-color-blue:#478BB3;
+    --secundairy-color-yellow:#F8C463;
     --secundairy-color-brown:#66BA96;
 
     --grayscale-color-lightest-gray:#EDEDED;
