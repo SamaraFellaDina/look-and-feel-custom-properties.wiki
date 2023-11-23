@@ -298,6 +298,15 @@ body {
 }
 ```
 
+* Wel heb ik selector grouping goed onder de knie.
+```css
+h1, h2, h3, h4, h5, h6, p {
+    color: var(--primairy-color-black);
+    margin-block-start: 0.5em;
+    margin-block-end: 0.8em;
+}
+```
+
 # Bronnen
 *[Medium.com](https://medium.com/circuits-technical-talks/dry-css-9cbe3215af3d)
 
