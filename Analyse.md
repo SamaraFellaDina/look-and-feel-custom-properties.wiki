@@ -140,7 +140,7 @@ html {
 ```
 Wanneer je dan leuke extensions hebt, kan je ook gemakkelijk zien of het programma de kleuren juist genereerd. 
 
-![Foto van de code](blob:https://imgur.com/a07bb4d8-3758-4969-83ad-d8d678b5f4f9)
+![Foto van de code](https://i.imgur.com/wmB3nGr.png)
 
 # Bronnen
 * [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
