@@ -324,6 +324,13 @@ h1, h2, h3, h4, h5, h6, p {
     margin-block-end: 0.8em;
 }
 ```
+## Naamgeving
+### Vindt je dat je een goede naamgeving hebt gegeven aan elementen en custom properties?
+* Ik denk dat ik goed heb nagedacht over de namen van de custom properties, er wordt juist gespecificeerd en wanneer je iets opzoekt krijg je een gemakkelijke selectie te zien in kleur bijvoorbeeld. En ik denk dat de naamgeving goed aanduidt waaroor de eenheid staat. 
+* Ook hebben de `id`'s een goede naamgeving
+  * In het Engels 
+  * Zonder hoofdletters (Dat was in het begin nog lastig om eruit te laten😶)
+  * Er worden geen spaties gebruikt, maar streepjes.
 
 # Bronnen
 *[Medium.com](https://medium.com/circuits-technical-talks/dry-css-9cbe3215af3d)
