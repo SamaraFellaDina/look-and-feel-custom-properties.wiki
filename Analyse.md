@@ -81,9 +81,10 @@ Je wilt de naamgeving van het element dus ook een naam geven die te maken heeft 
 er worden naar de volgende onderdelen gekeken: 
 * Kleuren
 * Typografie
+* Buttons
+* Buttons
 * Iconen
 * Logo's
-* Buttons
 
 ## Kleuren
 ### Wat valt je op?
@@ -174,6 +175,11 @@ body {
 }
 ```
 
+## Buttons
+### Wat valt je op? 
+* Alle buttons hebben bijna geen `border-radius`
+* Voor de rest verschilt het wel erg veel
+  * Wel kan je gemakkelijk gebruik maken van primaire kleuren om er terug op te refereren via `var()`.
 
 
 # Bronnen
