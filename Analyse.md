@@ -181,6 +181,7 @@ body {
 * Voor de rest verschilt het wel erg veel
   * Wel kan je gemakkelijk gebruik maken van primaire kleuren om er terug op te refereren via `var()`.
   * Je hoeft voor deze oplossing niet per se een custom propertie te maken, aangezien je gebruik kan maken van de parent van de buttons. 
+* De elementen worden gecentreerd in de button.
 ```css
 button {
     border-radius: 1px;
@@ -205,6 +206,8 @@ img {
     border-radius: var(--content-radius);
 }
 ```
+
+* Wel kan ik binnen de `button` parent kijken hoe ik ervoor zorg dat de elementen gecentreerd zijn in het element, maar daarvoor moet ik het eerst bouwen.
 
 # Bronnen
 * [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
