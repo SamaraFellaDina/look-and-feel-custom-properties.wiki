@@ -79,9 +79,21 @@ Je wilt de naamgeving van het element dus ook een naam geven die te maken heeft 
 
 # Welke onderdelen van de living styleguide kunnen worden overgenomen?
 er worden naar de volgende onderdelen gekeken: 
+* Kleuren
+* Typografie
+* Iconen
+* Logo's
+* Buttons
 
+## Kleuren
+### Wat valt je op?
+Er is een duidelijke selectie een kleuren gegeven in de living styleguide. Ik merkte voorheen dat het altijd erg onhandig is dat we elke keer moeten opzoeken over welke kleuren het gaan. Daarom vind ik deze opdracht over custom properties ook erg goed
+### Wat zou je kunnen doen? 
+Voor de kleuren kunnen we in de `html` parent de kleuren plaatsen, aangezien deze kleuren terug gaan komen in het gehele bestand. 
 
+![Foto van de kleuren](https://i.imgur.com/HWGNfRr.png)
 
+#### Code
 
 
 # Bronnen
