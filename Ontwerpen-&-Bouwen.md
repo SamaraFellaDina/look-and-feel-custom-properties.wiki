@@ -127,6 +127,13 @@ html {
   --content-radius:3px;
 }
 ```
+* fonts
+Logisch eigenlijk, je wilt dat het font + de fallback op een juiste manier wordt meimplenmenteerd. Daarom dacht ik tijdens het maken van de tekst van, waarom is dit eigenlijk geen custom property. Ik merkte namelijk tijdens het bouwen dat de `<button>` niet het juiste font kreeg, ondanks dat de `font-family` in de body zat. Daarom dacht ik dat het toch handig was om voor de `font-family` een custom property te maken voor dit soort gevallen. 
+
+```css
+html {
+    --fonts:"ProximaNova", sans-serif;    
+}
 
 ### De code
 
