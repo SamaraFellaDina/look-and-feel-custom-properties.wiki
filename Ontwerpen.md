@@ -1,0 +1,1 @@
+Inmiddels heb ik al gekeken hoe ik een aantal eenheden een custom propertie geef. Door middel van een ontwerp maken, kan ik uiteindelijk door middel van bouwen ook zien of er meer elementen zijn die een custom propertie kunnen gebruiken. Ik wil een schets maken die wordt gebasseerd op mijn huidige opdracht voor look-and-feel-coorparate-identity.
