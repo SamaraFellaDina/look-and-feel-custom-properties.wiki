@@ -126,6 +126,7 @@ Ik had bij de analysefase al een aantal custom properties kunnen maken, echter t
 html {
   --content-radius:3px;
 }
+```
 
 ### De code
 
