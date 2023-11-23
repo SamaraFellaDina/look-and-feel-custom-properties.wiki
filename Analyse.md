@@ -140,6 +140,9 @@ html {
 ```
 Wanneer je dan leuke extensions hebt, kan je ook gemakkelijk zien of het programma de kleuren juist genereerd. 
 
+![Foto van de code](https://i.imgur.com/wmB3nGr.png)
+
+
 ## Typografie
 Funda gebruikt als allereerst een font van Proxima Nova, maar dat is een `@font-face`.
 
@@ -148,10 +151,19 @@ Funda gebruikt als allereerst een font van Proxima Nova, maar dat is een `@font-
 
 ![opties custom properties](https://i.imgur.com/rXvgNQd.png)
 
+### Code
+```css
+body{
+    font-family: "proxima-nova", Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    color: var(--primairy-color-black);
+}
+```
+* Ik heb het gebruikte font van Funda ook ingevoegd in de body, aangezien die ook wordt gebruikt in het hele bestand. 
 
 
-
-![Foto van de code](https://i.imgur.com/wmB3nGr.png)
 
 # Bronnen
 * [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
