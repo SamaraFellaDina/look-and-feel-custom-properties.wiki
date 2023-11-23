@@ -15,7 +15,12 @@ Ik heb al aardig gekeken hoe de custom properties er per onderdeel er gaan uitzi
   * Platte tekst (het `<p>` element)
   * Een tekst met een kader
   * Het weergeven van de custom properties
-  
+Dit wil ik graag in mijn schets bouwen, om daarna goed te kijken door welke onderdelen het is ingedeeld. 
+
+### De schets
+
+![breakdownschets](blob:https://imgur.com/3b938047-d163-4095-8d01-129a7c433646)
+
 
 # Bouwen
 Uiteindelijk ben ik een website gaan bouwen en gaan testen op een eigen pagina. [De site over custom-properties kan je hier vinden](https://samarafelladina.github.io/look-and-feel-custom-properties/).
