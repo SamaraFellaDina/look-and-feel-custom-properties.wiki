@@ -140,6 +140,15 @@ html {
 ```
 Wanneer je dan leuke extensions hebt, kan je ook gemakkelijk zien of het programma de kleuren juist genereerd. 
 
+## Typografie
+Funda gebruikt als allereerst een font van Proxima Nova, maar dat is een `@font-face`.
+
+### Wat valt je op?
+* De headings en alle paragraven gebruiken eigenlijk standaard de kleur `#333333;`. Deze heb ik net behandeld toevallig. Het gaat namelijk over de primaire kleur. Dit geldt voor het h1, h2, h3 en het p element. Hiervoor kan dus shorthand gebruikt worden.
+
+
+
+
 ![Foto van de code](https://i.imgur.com/wmB3nGr.png)
 
 # Bronnen
