@@ -180,7 +180,31 @@ body {
 * Alle buttons hebben bijna geen `border-radius`
 * Voor de rest verschilt het wel erg veel
   * Wel kan je gemakkelijk gebruik maken van primaire kleuren om er terug op te refereren via `var()`.
+  * Je hoeft voor deze oplossing niet per se een custom propertie te maken, aangezien je gebruik kan maken van de parent van de buttons. 
+```css
+button {
+    border-radius: 1px;
+}
+```
+* Echter valt het op dat meerdere objecten gebruik maken van deze radius, dus je zou dan in de html een custom propertie maken hiervan en ook voor onderdelen als tables, foto's en tabs kunnen gebruiken. Dus hiervoor is een custom propertie gemaakt.
 
+```css
+html {
+    --content-radius: 1px
+}
+```
+
+Zo kan je de radius gemakkelijk gebruiken op anderen elementen, ook kan je bij twijfel de eenheid aanpassen bij de custom properties.
+
+```
+button {
+    border-radius: var(--content-radius);
+}
+
+img {
+    border-radius: var(--content-radius);
+}
+```
 
 # Bronnen
 * [**mdn web docs** | css custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
