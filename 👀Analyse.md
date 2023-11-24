@@ -1,6 +1,6 @@
 # Wat is de opdracht? 
 
-Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige opdracht hebben we al gekeken naar de [The living styleguide](https://samarafelladina.github.io/look-and-feel-living-styleguide/), deze wordt verder bekeken tijdens deze opdracht. Ik ga de elementen analyseren en bekijken hoe ik deze onderdelen maak tot custom properties
+Tijdens deze opdracht wordt er meer verdiept in custom properties. Bij de vorige opdracht hebben we al gekeken naar de [The living styleguide](https://github.com/Naddybs/look-and-feel-living-styleguide/wiki), deze wordt verder bekeken tijdens deze opdracht. Ik ga de elementen analyseren en bekijken hoe ik deze onderdelen maak tot custom properties
 * Denk aan elementen als:
   * Font sizes
   * Kleuren
