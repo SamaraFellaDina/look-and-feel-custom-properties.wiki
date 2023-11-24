@@ -4,4 +4,4 @@ Bij deze opdracht wordt er meer verdiept in custom properties! Hieronder kan je 
 # navigeer hier door de wiki heen.
 * [Analyse](https://github.com/SamaraFellaDina/look-and-feel-custom-properties/wiki/Analyse)
 * [Ontwerpen & Bouwen](https://github.com/SamaraFellaDina/look-and-feel-custom-properties/wiki/Ontwerpen-&-Bouwen)
-* [issues en reflecteren]()
+* [Issues & Reflectie]()
